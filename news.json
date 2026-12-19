@@ -1,5 +1,5 @@
 {
-	"generated_at": "2026-12-18T22:24:44.627Z",
+	"generated_at": "2026-12-19T01:28:17.967Z",
 	"channels": [
 		{
 			"id": "1256213928283734049",
@@ -330,6 +330,26 @@
 			"url": "https://discord.com/channels/1114276509146959982/1284175717491282002",
 			"messages": [
 				{
+					"id": "1583647267418677300",
+					"author": "papash_2456vvv",
+					"author_color": "#9b59b6",
+					"avatar": "https://cdn.discordapp.com/avatars/819311382871933009/268f50105a02a795f298fe7593591393.png?size=64",
+					"content": "продаю спавнер зомбі ,ціна подоговору",
+					"timestamp": "2026-12-19T00:48:51.296000+00:00",
+					"edited_timestamp": null,
+					"attachments": [
+						{
+							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1583647267066478752/image.png?ex=6b2725f3&is=6b25d473&hm=954d168f8d5022d8f99ea723de873e4add0e9f8cf4b8243bc67c04dd9d3c4862&",
+							"name": "image.png",
+							"content_type": "image/webp",
+							"width": 823,
+							"height": 767
+						}
+					],
+					"embeds": [],
+					"url": "https://discord.com/channels/1114276509146959982/1284175717491282002/1583647267418677300"
+				},
+				{
 					"id": "1583217588488372316",
 					"author": "Госпожа Endri0",
 					"author_color": "#ff8400",
@@ -647,41 +667,6 @@
 					"attachments": [],
 					"embeds": [],
 					"url": "https://discord.com/channels/1114276509146959982/1284175717491282002/1577272008419446857"
-				},
-				{
-					"id": "1576350046247587921",
-					"author": "Stivhead",
-					"author_color": "#ff8400",
-					"avatar": "https://cdn.discordapp.com/avatars/334411253264941066/27e761c93ec926cc33d12b4ea36bff96.png?size=64",
-					"content": "<@&1181709309860663360> \n\nВсіх вітаю, Стівхєд на зв'язку!\n\nХочу повідомити вам про перший прес-реліз наших майбутніх правил реєстрації а також рекомендацій щодо будівництва інфраструктури на сервері який ви можете знайти тут!\n https://docs.google.com/document/d/1re0lRX-zqNdSzcSKCRp8XSfVfpwv4JCuSPxCOy40N08/edit?usp=sharing \n\nТерАвтоДор продовжить працювати на цьому сезоні, створюючи інфраструктуру для всіх гравців!\n\nДякуємо за підтримку на минулому сезоні, і ми постараємо побудувати ще більше цього сезону!\n\n(Якщо будуть питання - звертайтеся до мене у ПП)",
-					"mentions": {
-						"roles": {
-							"1181709309860663360": {
-								"name": "📣 Пінг・Оголошення",
-								"color": "#2ecc71"
-							}
-						}
-					},
-					"timestamp": "2026-11-28T21:32:18.193000+00:00",
-					"edited_timestamp": "2026-11-28T21:37:39.247000+00:00",
-					"attachments": [
-						{
-							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1576350045903786024/Screenshot_20261128_163046_Docs.jpg?ex=6b26f7e2&is=6b25a662&hm=bc11865af9e36051067c40373467abd6ee66685ec58b20a786d0c1dc0736f89d&",
-							"name": "Screenshot_20261128_163046_Docs.jpg",
-							"content_type": "image/jpeg",
-							"width": 1162,
-							"height": 1162
-						}
-					],
-					"embeds": [
-						{
-							"title": "Інформаційний буклет ТерАвтоДору",
-							"description": "Інформаційний буклет ТерАвтоДору Правила реєстрації транспортних засобів та рекомендації щодо будівництва загально серверної транспортної інфраструктури        Редакція від 28 листопада 202...",
-							"url": "https://docs.google.com/document/d/1re0lRX-zqNdSzcSKCRp8XSfVfpwv4JCuSPxCOy40N08/edit?usp=sharing",
-							"image": "https://lh7-us.googleusercontent.com/docs/AHkbwyKc40jCDy7--DHV-TbaT2rofu6HYe3b_O9YquSOSPDUyM77uR3uFL4pZP2w5u2Li-7d4_waYSHaqrZX5nmKEQ4pVR72QcbM9mNlZ9euJTe32F_PsEU=w1200-h630-p"
-						}
-					],
-					"url": "https://discord.com/channels/1114276509146959982/1284175717491282002/1576350046247587921"
 				}
 			],
 			"posts": []
@@ -1235,7 +1220,7 @@
 						"edited_timestamp": "2026-12-16T22:36:54.431000+00:00",
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1582888396823728238/1582888397146427552/image.webp?ex=6b265d72&is=6b250bf2&hm=64ebf8d79b855a273dfeef54089032caadcd16724cdaeb249ca60c46d37ee9ae&",
+								"url": "https://cdn.discordapp.com/attachments/1582888396823728238/1582888397146427552/image.webp?ex=6b270632&is=6b25b4b2&hm=1b3fc147489ac8c1de40d01f5935f06ed5e339426e444dcd666162fa3ed8a47b&",
 								"name": "image.webp",
 								"content_type": "image/png",
 								"width": 770,
@@ -1299,7 +1284,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1582888396823728238/1582889429188739092/image-2.png?ex=6b265e68&is=6b250ce8&hm=771c9e92d311a9b7443267b2d4394cc00a5521b63754042c39bc5c480dfc0c84&",
+									"url": "https://cdn.discordapp.com/attachments/1582888396823728238/1582889429188739092/image-2.png?ex=6b270728&is=6b25b5a8&hm=6eea0dcdf9ba6857bc47563a3286b92f1b0185f9a3f8b189b1d99f19b3129656&",
 									"name": "image-2.png",
 									"content_type": "image/png",
 									"width": 387,
@@ -1376,7 +1361,7 @@
 									"title": null,
 									"description": null,
 									"url": "https://cdn.discordapp.com/attachments/1546783869842366524/1574379422277173418/image0.gif",
-									"image": "https://cdn.discordapp.com/attachments/1546783869842366524/1574379422277173418/image0.gif?ex=6b266418&is=6b251298&hm=83e40bd419a9c4291298d30071f84b6755f485744a72ab6a8cca8393df452b6c&"
+									"image": "https://cdn.discordapp.com/attachments/1546783869842366524/1574379422277173418/image0.gif?ex=6b270cd8&is=6b25bb58&hm=2745aa0863140a0ba5b8da0806ee8f9778e96d3cb3c98196312015d624991bd1&"
 								}
 							],
 							"url": "https://discord.com/channels/1114276509146959982/1582888396823728238/1582889750748991530"
@@ -3205,7 +3190,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1580936810425745439/1580936810845044826/photo_2026-11-25_16-19-26.jpg?ex=6b268424&is=6b2532a4&hm=cf175744569b6dc17f4d9f3b243de5f4b1e91bef6d8029b326f7634e9ffc2632&",
+								"url": "https://cdn.discordapp.com/attachments/1580936810425745439/1580936810845044826/photo_2026-11-25_16-19-26.jpg?ex=6b272ce4&is=6b25db64&hm=e985534b505ed6f642fcd4f0957ddef2ba9812030b5bb4bcb72ef08da437fc1e&",
 								"name": "photo_2026-11-25_16-19-26.jpg",
 								"content_type": "image/jpeg",
 								"width": 1500,
@@ -3582,21 +3567,21 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580555966313795604/2A944CD7-C811-4403-B249-B698D0B8FDCC.png?ex=6b2672f3&is=6b252173&hm=f7e5b5eecabe2bf1ecdbcbb0037e5bae4ac2b24484dc57df3c94d4681fc81e10&",
+								"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580555966313795604/2A944CD7-C811-4403-B249-B698D0B8FDCC.png?ex=6b271bb3&is=6b25ca33&hm=475c87b0561e6bb9bbc18fff534bf6061e4b3de14c8544945282529839e598b3&",
 								"name": "2A944CD7-C811-4403-B249-B698D0B8FDCC.png",
 								"content_type": "image/png",
 								"width": 2560,
 								"height": 1600
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580555967416770560/image.png?ex=6b2672f3&is=6b252173&hm=ed3ef3362b7f682028a305b553b5108038c65a17d74d8aec365fffc1b255057e&",
+								"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580555967416770560/image.png?ex=6b271bb3&is=6b25ca33&hm=6724efee3878c2c94e04e4c71ee2dfad881560b869a740b1f47c74ffb68993be&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 2894,
 								"height": 4093
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580555968360480778/image.png?ex=6b2672f4&is=6b252174&hm=9fad49b4da0392264eb926260f17824c8638942a42d9bbab2e9d0df2cd44c34c&",
+								"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580555968360480778/image.png?ex=6b271bb4&is=6b25ca34&hm=c2ced47938deec8ed2104f643d8ebad26c23f113afd8b2609d2a2ded125ca535&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 2894,
@@ -3617,7 +3602,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580556810874523800/Screenshot_3.jpg?ex=6b2673bd&is=6b25223d&hm=b5b2c8c9a6fec4697aaf480d0dc67c22c857ee588937fffa74073f8eb2267392&",
+									"url": "https://cdn.discordapp.com/attachments/1580555964988526664/1580556810874523800/Screenshot_3.jpg?ex=6b271c7d&is=6b25cafd&hm=9bd7b0d6c75454496294102b65ab38021c77c93ddfec454b34511603b9abf8be&",
 									"name": "Screenshot_3.jpg",
 									"content_type": "image/jpeg",
 									"width": 433,
