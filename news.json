@@ -1,5 +1,5 @@
 {
-	"generated_at": "2026-12-21T00:01:39.341Z",
+	"generated_at": "2026-12-21T05:19:15.115Z",
 	"channels": [
 		{
 			"id": "1256213928283734049",
@@ -26,7 +26,7 @@
 					"edited_timestamp": null,
 					"attachments": [
 						{
-							"url": "https://cdn.discordapp.com/attachments/1256213928283734049/1584181014408986625/image_18.png?ex=6b29170a&is=6b27c58a&hm=eae41ce2c6426f3d7118ad0de4d147db1f9c465888d0d977380858e561581dce&",
+							"url": "https://cdn.discordapp.com/attachments/1256213928283734049/1584181014408986625/image_18.png?ex=6b29bfca&is=6b286e4a&hm=322e48a888b5ebee2d787cda3962d86d132320cc2a6dd0e004c906b27d408522&",
 							"name": "image_18.png",
 							"content_type": "image/webp",
 							"width": 1919,
@@ -453,7 +453,7 @@
 					"edited_timestamp": null,
 					"attachments": [
 						{
-							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1583647267066478752/image.png?ex=6b292033&is=6b27ceb3&hm=17dee8a3b96cb066f00d4d500eb2c8da5a21c130a8b39d825f9ddef47d9520ae&",
+							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1583647267066478752/image.png?ex=6b29c8f3&is=6b287773&hm=242217036156144461ec3458cd91ad1790d6cf6717c0b52f053795fe04e55778&",
 							"name": "image.png",
 							"content_type": "image/webp",
 							"width": 823,
@@ -506,7 +506,7 @@
 				{
 					"id": "1579615503549333636",
 					"author": "HAOSTIM",
-					"author_color": "#ff8400",
+					"author_color": null,
 					"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
 					"content": "<@&1181709309860663360> \n\nДрузі, прохання протягом цього тижня не відвідувати район Легеонія - там зараз тривають секретні будівельні роботи. \n\nВхід дозволено лише японцям за однієї умови: сувора таємниця та жодних спойлерів про те, що саме там зводиться. Дякуємо за розуміння! 🤫",
 					"mentions": {
@@ -569,14 +569,14 @@
 					"edited_timestamp": null,
 					"attachments": [
 						{
-							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1579527847473713242/32D529BD-42C5-403D-9316-C704FE80BB4C.png?ex=6b294cf1&is=6b27fb71&hm=2015085c1060550893c19a7674791f1c0a40be1deb354cda135ea38f5fa93d77&",
+							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1579527847473713242/32D529BD-42C5-403D-9316-C704FE80BB4C.png?ex=6b29f5b1&is=6b28a431&hm=7ed0067dac67f3ce36407c50a73f481128aa1fc59f5f1c905366ce3a25f4f6a3&",
 							"name": "32D529BD-42C5-403D-9316-C704FE80BB4C.png",
 							"content_type": "image/png",
 							"width": 1875,
 							"height": 1294
 						},
 						{
-							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1579527848253849660/A8BAF896-8832-4F5E-B8D3-335D4A53FAE9.png?ex=6b294cf1&is=6b27fb71&hm=b56a2652e46ea5ff155fca6d690acef35e8da4cfce0156686564688e64609ab0&",
+							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1579527848253849660/A8BAF896-8832-4F5E-B8D3-335D4A53FAE9.png?ex=6b29f5b1&is=6b28a431&hm=8554dfb29a614c10d383bbe0a176a565321ea56bd645db7ba127b2e13a983ba4&",
 							"name": "A8BAF896-8832-4F5E-B8D3-335D4A53FAE9.png",
 							"content_type": "image/png",
 							"width": 1993,
@@ -609,7 +609,7 @@
 					"edited_timestamp": null,
 					"attachments": [
 						{
-							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1579168072932130856/image.png?ex=6b294f60&is=6b27fde0&hm=257eed2cc9e26d8b81996d3316b9f2b9bdd82a442dc3e216b222bc40777043b6&",
+							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1579168072932130856/image.png?ex=6b29f820&is=6b28a6a0&hm=c6ae0d32fa54a8133035f6f8c919d7e02c9d5e45953def028e2a2871742b3525&",
 							"name": "image.png",
 							"content_type": "image/png",
 							"width": 1919,
@@ -739,14 +739,14 @@
 						"edited_timestamp": "2026-12-19T13:29:05.482000+00:00",
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1583838440070324347/1583838440318046329/2026-12-19_14.42.23.png?ex=6b29297e&is=6b27d7fe&hm=e46e49154a0831f5bf22755eea79ca19a5cd66045667e00d8f667809e2c07d5e&",
+								"url": "https://cdn.discordapp.com/attachments/1583838440070324347/1583838440318046329/2026-12-19_14.42.23.png?ex=6b29d23e&is=6b2880be&hm=067a033b221fc1ced4b064375ac9a94cf0600968d81290c7593504b90f9c35da&",
 								"name": "2026-12-19_14.42.23.png",
 								"content_type": "image/png",
 								"width": 1920,
 								"height": 1017
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1583838440070324347/1583838440825422062/2026-12-19_15.19.32.png?ex=6b29297e&is=6b27d7fe&hm=e8eeded5ca1232c763aacbdbf384a51d42aa5c764cbe2ff85ceeebc4b9d891c8&",
+								"url": "https://cdn.discordapp.com/attachments/1583838440070324347/1583838440825422062/2026-12-19_15.19.32.png?ex=6b29d23e&is=6b2880be&hm=b5df38da2dc96af7ea50cfacfabfe4a7603edb5d19963198be94fef3be91fc0d&",
 								"name": "2026-12-19_15.19.32.png",
 								"content_type": "image/png",
 								"width": 1920,
@@ -788,7 +788,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1583669458210127953/1583669459632259222/lv_0_20261219040717.mp4?ex=6b2934de&is=6b27e35e&hm=e0e41940c3422bc4a9a5c3dade71087f59780909bd835bbd2eeb2f262bbaf92d&",
+								"url": "https://cdn.discordapp.com/attachments/1583669458210127953/1583669459632259222/lv_0_20261219040717.mp4?ex=6b29dd9e&is=6b288c1e&hm=46eab15b1fcc52f38a065262518474c3a9ab066c611fca1f8d325144d7aa31cf&",
 								"name": "lv_0_20261219040717.mp4",
 								"content_type": "video/mp4",
 								"width": 1280,
@@ -817,7 +817,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1583665664118497341/1583665665825570948/2026-12-19-035750895.mp4?ex=6b293155&is=6b27dfd5&hm=95e3dbefcbe1110381aa93ed5199516427991281caed7ac0608baa6a183fd4d7&",
+								"url": "https://cdn.discordapp.com/attachments/1583665664118497341/1583665665825570948/2026-12-19-035750895.mp4?ex=6b29da15&is=6b288895&hm=786d3c43a0282a32a4a5f89360da0b0d980c85d55e8378cbe1e3b18b9eda0177&",
 								"name": "2026-12-19-035750895.mp4",
 								"content_type": "video/mp4",
 								"width": 720,
@@ -1018,7 +1018,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1583530954260090961/1583530954922795159/image.png?ex=6b295ca0&is=6b280b20&hm=8919c3e71bc85632dd9ef35d1ca5aff2d3367fa7c2b64f314b720d3493b41afd&",
+								"url": "https://cdn.discordapp.com/attachments/1583530954260090961/1583530954922795159/image.png?ex=6b2a0560&is=6b28b3e0&hm=816990787fd327fc2f95d842fbf6ae26b9dc068ba5d6514823a5fa79aa8d7c56&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
@@ -1744,7 +1744,7 @@
 						{
 							"id": "1582889760979165337",
 							"author": "HAOSTIM",
-							"author_color": "#ff8400",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
 							"content": "Я уходжу з культу базальту\nІза причини тим що я вступав в культ базальту по причині те що вони були в місті металіка а також іза того що я не приходив до церкви базальту я був там тільки 1 рас",
 							"timestamp": "2026-12-16T22:38:47.687000+00:00",
@@ -1845,7 +1845,7 @@
 						{
 							"id": "1582892251636310040",
 							"author": "HAOSTIM",
-							"author_color": "#ff8400",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
 							"content": "Я якщо що говорив те що в мене часу нема щоб прийти в церкву базальту та краще буде щоб я уйшов",
 							"mentions": {
@@ -1903,7 +1903,7 @@
 						{
 							"id": "1582892642247901328",
 							"author": "HAOSTIM",
-							"author_color": "#ff8400",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
 							"content": "Ок",
 							"mentions": {
@@ -1936,7 +1936,7 @@
 									"title": null,
 									"description": null,
 									"url": "https://cdn.discordapp.com/attachments/1240259123489017930/1250489256686780466/melon.gif",
-									"image": "https://cdn.discordapp.com/attachments/1240259123489017930/1250489256686780466/melon.gif?ex=6b2955df&is=6b28045f&hm=9df505d0ce3786b62ecb22493a3a4ae911f322b78893919d6fafea28a25b8a43&"
+									"image": "https://cdn.discordapp.com/attachments/1240259123489017930/1250489256686780466/melon.gif?ex=6b29fe9f&is=6b28ad1f&hm=556efbdde78fad73eab17d364858469c860be6f72c1c6d67e7a77a242e325b5b&"
 								}
 							],
 							"url": "https://discord.com/channels/1114276509146959982/1582888396823728238/1582892722493071411"
@@ -1944,7 +1944,7 @@
 						{
 							"id": "1582892926319722588",
 							"author": "HAOSTIM",
-							"author_color": "#ff8400",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
 							"content": "Возможно іза сітуації в місті ти сам знаєш то возможно те що я на зовсім перейду к вам",
 							"mentions": {
@@ -2193,21 +2193,21 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1582037340426342511/1582037341256556695/image.png?ex=6b293396&is=6b27e216&hm=769af241c69104772f5d8a8c1b7817fcc7d8b5a2fb88c1e93ecf9524f0ceb4bd&",
+								"url": "https://cdn.discordapp.com/attachments/1582037340426342511/1582037341256556695/image.png?ex=6b29dc56&is=6b288ad6&hm=9fa65778e71948dde84c2f551e791c1f3764decffb1776d91696098dbd8fb80c&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
 								"height": 1080
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1582037340426342511/1582037341781098496/image.png?ex=6b293397&is=6b27e217&hm=d2cbc34447515a80439c4514f74e8d14e92332e4f64ce5bb27a281e9039bb570&",
+								"url": "https://cdn.discordapp.com/attachments/1582037340426342511/1582037341781098496/image.png?ex=6b29dc57&is=6b288ad7&hm=896be737af2be0a94efba357a96c5e18e29e30cd041c6bca85c3c1903692bee0&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
 								"height": 1080
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1582037340426342511/1582037342271570050/image.png?ex=6b293397&is=6b27e217&hm=5dbbe5ef60639dc29dacab0fd49b33a56db86dee2865d3683fe973879ce585c1&",
+								"url": "https://cdn.discordapp.com/attachments/1582037340426342511/1582037342271570050/image.png?ex=6b29dc57&is=6b288ad7&hm=212a9551f8ef9edad0ab3a25f86f8fe71cb7360ad27a1fa098f381d62289f944&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
@@ -2669,14 +2669,14 @@
 					"starter": {
 						"id": "1581328397890486473",
 						"author": "HAOSTIM",
-						"author_color": "#ff8400",
+						"author_color": null,
 						"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
 						"content": "МетаЛегіон - об'єднання двох підрайонів: Мети та Легіону. Разом вони утворюють спільну територію, яка поєднує промисловість, житлову забудову, космічну інфраструктуру та портову діяльність.\n\nМетою МетаЛегіону є створення повноцінного міста з розвиненою інфраструктурою, власною структурою управління та налагодженими відносинами з іншими містами й районами.\n\n🏛️ Склад МетаЛегіону\n\nРайон Мета\nВулиця імені Сергія Макаренка - центральна вулиця району Мета.\nВулиця Космічна - територія космодрому та всієї пов'язаної з ним інфраструктури.\nВулиця Базальтова - житлова вулиця Святого Базальту.\n\nРайон Легіон\nВулиця імені Ієріхона - житлова вулиця Легіону.\nВулиця Героїв АТО - портова частина району, що відповідає за морську інфраструктуру та діяльність порту.\n\n🏗️ Поточний стан та розвиток\n\nНаразі МетаЛегіон активно розвивається та забудовується. На його території постійно ведуться будівельні роботи, а гравці беруть активну участь у розвитку міста.\n\nВулиця імені Сергія Макаренка вже має значну забудову, проте частина будівель ще перебуває на етапі будівництва.\nВулиця імені Ельшардо зараз займається будівництвом ракети та космодрому для неї.\nВулиця імені Базальту вже стала місцем проведення богослужінь.\nРайон Легіон також активно розбудовується: на його вулицях тривають будівельні роботи та розвиток інфраструктури.\n\nМетаЛегіон активно бере участь не лише в забудові, а й у загальному прогресі сезону. Його мешканці регулярно долучаються до різних активностей, розвивають свої проєкти та роблять внесок у спільний розвиток.\n\n🎯 Мета отримання статусу міста\n\nОтримання статусу міста дозволить МетаЛегіону продовжити розвиток спільної території, розширювати інфраструктуру, розвивати промисловість та зміцнювати зв'язки з іншими населеними пунктами.",
 						"timestamp": "2026-12-12T15:14:29.718000+00:00",
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1581328397890486473/1581328398968688831/image.png?ex=6b294255&is=6b27f0d5&hm=3d1e8090c1ece211f20892ccdc8399284618962a6054ece4a9add3006ea8be3d&",
+								"url": "https://cdn.discordapp.com/attachments/1581328397890486473/1581328398968688831/image.png?ex=6b29eb15&is=6b289995&hm=3922ce8689bdfd0e0109b1353d402e5b32be416b01e8a0abfc6740abebe445ec&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1620,
@@ -3079,7 +3079,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1581021893601787904/1582028613333557388/image0.jpg?ex=6b292b76&is=6b27d9f6&hm=c01b2878d9c8e40c8535db6b3a457559c3fe4b401465698d15f9647237ab163a&",
+									"url": "https://cdn.discordapp.com/attachments/1581021893601787904/1582028613333557388/image0.jpg?ex=6b29d436&is=6b2882b6&hm=b29e252ca24fa13d029d684cda17233cef1ee776c7f5bc8cec47d8bd145f34c5&",
 									"name": "image0.jpg",
 									"content_type": "image/jpeg",
 									"width": 201,
@@ -3125,7 +3125,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1580978289529323570/1580978289948893275/35d97248-c1eb-49c6-b227-b0b29edde010.png?ex=6b294dc5&is=6b27fc45&hm=bf8aeb4ce44ddaebbda4c37ead63e8d7c9a6210b959e9db83278bc2a58a0dd0e&",
+								"url": "https://cdn.discordapp.com/attachments/1580978289529323570/1580978289948893275/35d97248-c1eb-49c6-b227-b0b29edde010.png?ex=6b29f685&is=6b28a505&hm=4152a068f05dc8fdc45602228aa075381ebb1a671d234152e77141fff4d0c5f9&",
 								"name": "35d97248-c1eb-49c6-b227-b0b29edde010.png",
 								"content_type": "image/png",
 								"width": 1684,
@@ -3180,7 +3180,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1580978289529323570/1580979207045914796/416px-Deadman_Danny_Render.png?ex=6b294ea0&is=6b27fd20&hm=a9a85e32e24b35c68d5c207bb5cfdfbc994579a8c316f67e4c49f289d7589e9e&",
+									"url": "https://cdn.discordapp.com/attachments/1580978289529323570/1580979207045914796/416px-Deadman_Danny_Render.png?ex=6b29f760&is=6b28a5e0&hm=3ea61aecb031343ebc38565f38c5a345d6be3aebfdab9099692c369ac21aba86&",
 									"name": "416px-Deadman_Danny_Render.png",
 									"content_type": "image/png",
 									"width": 416,
@@ -3219,7 +3219,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1580978289529323570/1580990804325957773/9998983.png?ex=6b29596d&is=6b2807ed&hm=0cc20a794b2587afef20b5ad016b69ee9c69f4d614ee9f9b02d9c42e240ad6d1&",
+									"url": "https://cdn.discordapp.com/attachments/1580978289529323570/1580990804325957773/9998983.png?ex=6b2a022d&is=6b28b0ad&hm=81f0c4ba0387bfa3e7ad4baa6c1d92c89668390522172a31a6b49aff4d578b26&",
 									"name": "9998983.png",
 									"content_type": "image/png",
 									"width": 1080,
@@ -3251,7 +3251,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1580975644026736943/1580975644790235378/image.png?ex=6b294b4e&is=6b27f9ce&hm=97b1b89483d4f79c5eabfdae79b5293f32696eb257ae6a1b104599a56b5f2e45&",
+								"url": "https://cdn.discordapp.com/attachments/1580975644026736943/1580975644790235378/image.png?ex=6b29f40e&is=6b28a28e&hm=49128421c05ac3d53e818b84266bac4b85ce3c221d65c60cbf77ba4596f62cb0&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
@@ -3272,7 +3272,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1580975644026736943/1580977118810996796/latest.png?ex=6b294cae&is=6b27fb2e&hm=c4d573675a3d0d2185be3fa32273364f8123231fde1a5dd582507d844ff4cf8c&",
+									"url": "https://cdn.discordapp.com/attachments/1580975644026736943/1580977118810996796/latest.png?ex=6b29f56e&is=6b28a3ee&hm=7c1d54e38e2c5a3342bf4c9e5822598c9b0d2d77bfdcf930c9e34fefc42b8485&",
 									"name": "latest.png",
 									"content_type": "image/webp",
 									"width": 591,
@@ -3512,7 +3512,7 @@
 							"edited_timestamp": "2026-12-18T17:14:38.651000+00:00",
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1580975644026736943/1583532875519885563/image.png?ex=6b295e6a&is=6b280cea&hm=0fc5aee596a027f0881825d0c2a6b360f3998eff044d76030345e87c6f57c359&",
+									"url": "https://cdn.discordapp.com/attachments/1580975644026736943/1583532875519885563/image.png?ex=6b2a072a&is=6b28b5aa&hm=033823c4342def1815b6014f7119e7ef5f16bdf66aabc4058f013cd2e4467ae6&",
 									"name": "image.png",
 									"content_type": "image/png",
 									"width": 2200,
@@ -3565,7 +3565,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1580936810425745439/1580936810845044826/photo_2026-11-25_16-19-26.jpg?ex=6b292724&is=6b27d5a4&hm=10a55c43ee33a479a2c3359e8cb3c98eb278a5aeb376cdc3be2b6bf563363d09&",
+								"url": "https://cdn.discordapp.com/attachments/1580936810425745439/1580936810845044826/photo_2026-11-25_16-19-26.jpg?ex=6b29cfe4&is=6b287e64&hm=3d8a49e2b6dfca262d64e324b4aeb69b924d57226c48981f1a12225f8d7757f5&",
 								"name": "photo_2026-11-25_16-19-26.jpg",
 								"content_type": "image/jpeg",
 								"width": 1500,
