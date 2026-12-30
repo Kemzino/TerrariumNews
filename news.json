@@ -1,5 +1,5 @@
 {
-	"generated_at": "2026-12-30T17:57:24.292Z",
+	"generated_at": "2026-12-30T23:11:26.756Z",
 	"channels": [
 		{
 			"id": "1256213928283734049",
@@ -134,14 +134,14 @@
 					"edited_timestamp": null,
 					"attachments": [
 						{
-							"url": "https://cdn.discordapp.com/attachments/1256213928283734049/1583798079516053565/image.png?ex=6b3632e7&is=6b34e167&hm=c0dce1a40c77236befb4fdf8dc51ee9d43c458c5928a34c747d1e2291e919204&",
+							"url": "https://cdn.discordapp.com/attachments/1256213928283734049/1583798079516053565/image.png?ex=6b36dba7&is=6b358a27&hm=55cf17a79d71f2a82839f86a3eadadd5c1521b4aea359f4dba94f342da3b823a&",
 							"name": "image.png",
 							"content_type": "image/webp",
 							"width": 1063,
 							"height": 681
 						},
 						{
-							"url": "https://cdn.discordapp.com/attachments/1256213928283734049/1583798080036274409/image.png?ex=6b3632e7&is=6b34e167&hm=10b29d9c2a16a30fb4bb2eea96d9cdaf1a4e72d42c2b8461a5eb67d4abc68f2c&",
+							"url": "https://cdn.discordapp.com/attachments/1256213928283734049/1583798080036274409/image.png?ex=6b36dba7&is=6b358a27&hm=8bca67b61af5523b0b0b7c7844bd9b220c0dff18905c0092708f179e43f85673&",
 							"name": "image.png",
 							"content_type": "image/webp",
 							"width": 1026,
@@ -526,8 +526,8 @@
 				},
 				{
 					"id": "1583943261142253730",
-					"author": "belfegormel",
-					"author_color": "#ff8400",
+					"author": "raflesssia",
+					"author_color": null,
 					"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 					"content": "Важливе доповнення! Нівкоєму випадку не ламайте світло-лозу! Весь спавн захищено від спавну ворожих створінь!",
 					"timestamp": "2026-12-19T20:25:01.699000+00:00",
@@ -538,8 +538,8 @@
 				},
 				{
 					"id": "1583911745347649697",
-					"author": "belfegormel",
-					"author_color": "#ff8400",
+					"author": "raflesssia",
+					"author_color": null,
 					"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 					"content": "<@&1181709309860663360> \n\n# Вітаю гравців серверу! #\n\n**Спавн було розбудовано ще більше! **\n**З нового:** Парковка для наземного транспорту, парковка для повітряного транспорту, новий більший Торговий Центр, башта до порталу на Місяць, набережна з інсталяцією у вигляді ракети, судова зала, станція метро яка має сполучення Спавн-Міркраннум-Острови Міркраннума-Вертекс.\n\n**!ВАЖЛИВО!** Прошу паркувати літаючі судна на парковці для них (там де ажурні кружечки), принаймі великі. Якщо великий дерижабль (більше 1 чанку) чи літаючий транспорт буде помічено на парковці для машин то його може бути відбуксовано на належну парковку!\n\n**Всім дякую за увагу, допомогу і дотримання правил спавну!** \n*Якщо у вас є бажання створити свій магазинчик в ТЦ то пишіть мені в особисті. \nЗ будь-яких ідей і пропозицій покращити спавн, пишіть мені в особисті!*\n\n*також для вашої зручності карта спавну 💜 *\n1. Спавн\n2. Міні ТЦ та Офіс \"ТерАвтоДор\"\n3. Судова зала\n4. Башта до порталу на Місяць\n5. Набережна\n6. Великий Торговий Центр\n7. Парковка для наземного транспорту\n8. Парковка для повітряного транспорту\n9. Вхід в метро знаходиться біля башти на Місяць",
 					"mentions": {
@@ -554,14 +554,14 @@
 					"edited_timestamp": null,
 					"attachments": [
 						{
-							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1583911742474551376/image.png?ex=6b35f403&is=6b34a283&hm=41f2704d245baf86f90010e429885225f3cee5944bacc7cb8c35500841f03bcc&",
+							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1583911742474551376/image.png?ex=6b369cc3&is=6b354b43&hm=70e53d59426a18bc6a7fce8d2f66306b56233dc1ce0231c5d1050ee3a230783e&",
 							"name": "image.png",
 							"content_type": "image/png",
 							"width": 1920,
 							"height": 1080
 						},
 						{
-							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1583911744760188938/image11.png?ex=6b35f403&is=6b34a283&hm=91113229d04c79b856eff46d7bfe9645b7e5ea05bb7e4fea6b8b8e3ce2c1e43b&",
+							"url": "https://cdn.discordapp.com/attachments/1284175717491282002/1583911744760188938/image11.png?ex=6b369cc3&is=6b354b43&hm=1ae2e676b112e874cd79f69a8e45de2a500606a265133b350a022e6c0978aeea&",
 							"name": "image11.png",
 							"content_type": "image/png",
 							"width": 1920,
@@ -660,20 +660,20 @@
 					"tags": [
 						"Новини"
 					],
-					"message_count": 2,
+					"message_count": 3,
 					"created_at": "2026-12-29T23:10:47.872000+00:00",
 					"url": "https://discord.com/channels/1114276509146959982/1587608857071583424",
 					"starter": {
 						"id": "1587608857071583424",
-						"author": "belfegormel",
-						"author_color": "#ff8400",
+						"author": "raflesssia",
+						"author_color": null,
 						"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 						"content": "Вітаю гравців Терраріума!\n\nНа спавні з'явилися рекламні дошки, на яких ви можете розмістити рекламу про ваш магазинчик!\n\nРозмір дошки 3х3, або можете орендувати дві і у вас вийде 6х3 по вертикалі.\n\nВартість аренди:\nНа тиждень - 3х3 = 5 шпорок - 6х3 = 10 шпорок\nНа місяць - 3х3 = 18 шпорок - 6х3 = 32 шпорки\n\nПри купівлі аренди від місяця, за 64 шпорки можу зробити картинку рекламного оголошення для вас!",
 						"timestamp": "2026-12-29T23:10:47.872000+00:00",
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1587608857071583424/1587608857771909220/image.png?ex=6b363838&is=6b34e6b8&hm=2bba4f4e19ecbc7b452ad3e6a58c9a81e76997949d6bb9dbc0329c6524eefbee&",
+								"url": "https://cdn.discordapp.com/attachments/1587608857071583424/1587608857771909220/image.png?ex=6b36e0f8&is=6b358f78&hm=78b1ea9a283f292c11c1cdbf26300bc7f3d1b4349d8645cb8703fd0a49c9b7b0&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
@@ -698,8 +698,8 @@
 						},
 						{
 							"id": "1587622906077384837",
-							"author": "belfegormel",
-							"author_color": "#ff8400",
+							"author": "raflesssia",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 							"content": "Напишеш в пп завтра",
 							"mentions": {
@@ -712,6 +712,23 @@
 							"attachments": [],
 							"embeds": [],
 							"url": "https://discord.com/channels/1114276509146959982/1587608857071583424/1587622906077384837"
+						},
+						{
+							"id": "1587927439399719155",
+							"author": "Yaroslav",
+							"author_color": "#9b59b6",
+							"avatar": "https://cdn.discordapp.com/avatars/537675811667443752/5784c3fa801088405ab1da26ad921b98.png?size=64",
+							"content": "куплляю також, зараз напишу",
+							"mentions": {
+								"users": {
+									"483200783404367882": "raflesssia"
+								}
+							},
+							"timestamp": "2026-12-30T20:16:43.818000+00:00",
+							"edited_timestamp": null,
+							"attachments": [],
+							"embeds": [],
+							"url": "https://discord.com/channels/1114276509146959982/1587608857071583424/1587927439399719155"
 						}
 					]
 				},
@@ -719,7 +736,7 @@
 					"id": "1587608033968521216",
 					"title": "Не приємні новини",
 					"tags": [],
-					"message_count": 3,
+					"message_count": 6,
 					"created_at": "2026-12-29T23:07:31.629000+00:00",
 					"url": "https://discord.com/channels/1114276509146959982/1587608033968521216",
 					"starter": {
@@ -788,6 +805,47 @@
 							"attachments": [],
 							"embeds": [],
 							"url": "https://discord.com/channels/1114276509146959982/1587608033968521216/1587617954495995956"
+						},
+						{
+							"id": "1587936546332479593",
+							"author": "HAOSTIM",
+							"author_color": "#ff8400",
+							"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
+							"content": "нажаль сьогодні не зміг зайти",
+							"timestamp": "2026-12-30T20:52:55.080000+00:00",
+							"edited_timestamp": null,
+							"attachments": [],
+							"embeds": [],
+							"url": "https://discord.com/channels/1114276509146959982/1587608033968521216/1587936546332479593"
+						},
+						{
+							"id": "1587936941746430073",
+							"author": "HAOSTIM",
+							"author_color": "#ff8400",
+							"avatar": "https://cdn.discordapp.com/avatars/1234847323180236859/e39e60d589dac6fe7bf1f3902605c8ce.png?size=64",
+							"content": "світла не особо було",
+							"timestamp": "2026-12-30T20:54:29.354000+00:00",
+							"edited_timestamp": null,
+							"attachments": [],
+							"embeds": [],
+							"url": "https://discord.com/channels/1114276509146959982/1587608033968521216/1587936941746430073"
+						},
+						{
+							"id": "1587936985236901991",
+							"author": "papash_2456vvv",
+							"author_color": "#9b59b6",
+							"avatar": "https://cdn.discordapp.com/avatars/819311382871933009/49ed7616dd1506a48c16d3e167f1bf65.png?size=64",
+							"content": "нічого",
+							"mentions": {
+								"users": {
+									"1234847323180236859": "HAOSTIM"
+								}
+							},
+							"timestamp": "2026-12-30T20:54:39.723000+00:00",
+							"edited_timestamp": null,
+							"attachments": [],
+							"embeds": [],
+							"url": "https://discord.com/channels/1114276509146959982/1587608033968521216/1587936985236901991"
 						}
 					]
 				},
@@ -810,14 +868,14 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1587607168624893993/1587607170265120939/2026-12-30_00.48.21_x-2560_z-2560.png?ex=6b3636a5&is=6b34e525&hm=971c13e01695d0778d8166e4f8190f01c6eeb47f511a3f09ad6bafb712899efe&",
+								"url": "https://cdn.discordapp.com/attachments/1587607168624893993/1587607170265120939/2026-12-30_00.48.21_x-2560_z-2560.png?ex=6b36df65&is=6b358de5&hm=4d1bafa0d1d51264c0e22ee5fdc6ce06e5724d1488bc2013cbfe8531688715f6&",
 								"name": "2026-12-30_00.48.21_x-2560_z-2560.png",
 								"content_type": "image/png",
 								"width": 5120,
 								"height": 5120
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1587607168624893993/1587607170881687734/image.png?ex=6b3636a5&is=6b34e525&hm=e9d8950efc786a4c44a94aa7770434601b702494a21a80292eacb95fd93bd0f4&",
+								"url": "https://cdn.discordapp.com/attachments/1587607168624893993/1587607170881687734/image.png?ex=6b36df65&is=6b358de5&hm=696b7af1408138234ad52d3f71d851c6497d90714f7c98b6d3a6b7446d651769&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
@@ -913,7 +971,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1587589009700429955/1587594809084874833/FireFax_skins.gif?ex=6b362b22&is=6b34d9a2&hm=2ae78099a5fae68ed5afcd8cd9ef996f459c50c1f24592497e3d9dddf7e7e194&",
+									"url": "https://cdn.discordapp.com/attachments/1587589009700429955/1587594809084874833/FireFax_skins.gif?ex=6b36d3e2&is=6b358262&hm=b9c1544d9a3acf780b47cacda33071a42aa2915a960d7c4db9f85236b61d5ea1&",
 									"name": "FireFax_skins.gif",
 									"content_type": "image/gif",
 									"width": 375,
@@ -1328,7 +1386,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1587414663786922096/1587414664289976431/video_pro_propuka.mp4?ex=6b362c1c&is=6b34da9c&hm=b70d46e2fd3ec5f869fb1aa0e8b13fcc6621b87f045ab5ff6036bcc3c6ecc1ee&",
+								"url": "https://cdn.discordapp.com/attachments/1587414663786922096/1587414664289976431/video_pro_propuka.mp4?ex=6b36d4dc&is=6b35835c&hm=299edf8d4c931a120fd0c970d9b7ba871a8164b664a30cffced0e927fcfcab3b&",
 								"name": "video_pro_propuka.mp4",
 								"content_type": "video/mp4",
 								"width": 480,
@@ -1347,7 +1405,7 @@
 							"content": "Можеш потім оленій пошукати",
 							"mentions": {
 								"users": {
-									"483200783404367882": "belfegormel"
+									"483200783404367882": "raflesssia"
 								}
 							},
 							"timestamp": "2026-12-29T10:30:42.289000+00:00",
@@ -1364,7 +1422,7 @@
 							"content": "Я думаю там не така потужність",
 							"mentions": {
 								"users": {
-									"483200783404367882": "belfegormel"
+									"483200783404367882": "raflesssia"
 								}
 							},
 							"timestamp": "2026-12-29T10:31:57.553000+00:00",
@@ -1375,8 +1433,8 @@
 						},
 						{
 							"id": "1587418004214513735",
-							"author": "belfegormel",
-							"author_color": "#ff8400",
+							"author": "raflesssia",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 							"content": "Івент в пошуках оленів Пророка треба",
 							"timestamp": "2026-12-29T10:32:25.005000+00:00",
@@ -1393,7 +1451,7 @@
 							"content": "Чому Пророка? Вони Миколая",
 							"mentions": {
 								"users": {
-									"483200783404367882": "belfegormel"
+									"483200783404367882": "raflesssia"
 								}
 							},
 							"timestamp": "2026-12-29T10:33:26.114000+00:00",
@@ -1404,8 +1462,8 @@
 						},
 						{
 							"id": "1587418367847833732",
-							"author": "belfegormel",
-							"author_color": "#ff8400",
+							"author": "raflesssia",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 							"content": "А пророк їх вкрав? Він же на санях їхав",
 							"mentions": {
@@ -1421,8 +1479,8 @@
 						},
 						{
 							"id": "1587418637931651135",
-							"author": "belfegormel",
-							"author_color": "#ff8400",
+							"author": "raflesssia",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 							"content": "Ну тоді олені тепер його, тихо спіздив і пішов, називається знайшов",
 							"timestamp": "2026-12-29T10:34:56.095000+00:00",
@@ -1439,7 +1497,7 @@
 							"content": "https://klipy.com/gifs/okak",
 							"mentions": {
 								"users": {
-									"483200783404367882": "belfegormel"
+									"483200783404367882": "raflesssia"
 								}
 							},
 							"timestamp": "2026-12-29T10:36:57.610000+00:00",
@@ -1787,7 +1845,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1586850129267265698/1586850129573445672/image.png?ex=6b361899&is=6b34c719&hm=618a099b5f60a32372b3f4ac8387178141d71b9d36880061093096f7e1438fd4&",
+								"url": "https://cdn.discordapp.com/attachments/1586850129267265698/1586850129573445672/image.png?ex=6b36c159&is=6b356fd9&hm=95318d8dcfc10f4db62e0cfeb1e39dd0cf4daa45a6410fba309cae2a9c5c6df7&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1430,
@@ -1812,7 +1870,7 @@
 									"title": null,
 									"description": null,
 									"url": "https://cdn.discordapp.com/attachments/1583665664118497341/1583971784892485723/1220-ezgif.com-added-text.gif",
-									"image": "https://cdn.discordapp.com/attachments/1583665664118497341/1583971784892485723/1220-ezgif.com-added-text.gif?ex=6b362bee&is=6b34da6e&hm=44428c6328d90c99d286f3c6bfdde8c6fe271f23f24c83432a45fecd292d3c99&"
+									"image": "https://cdn.discordapp.com/attachments/1583665664118497341/1583971784892485723/1220-ezgif.com-added-text.gif?ex=6b36d4ae&is=6b35832e&hm=e0e6e5dc7dfea0f7973bbc1461c10c72b50d38a87ac6a45ef05c53a7f359b993&"
 								}
 							],
 							"url": "https://discord.com/channels/1114276509146959982/1586850129267265698/1586850498776932556"
@@ -1881,7 +1939,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1586843932816580699/1586848505610375311/image.png?ex=6b361715&is=6b34c595&hm=73921687d86a34f8302b6b7cbdb8c88ad85baab8d3f7282c40599033da12ad4e&",
+									"url": "https://cdn.discordapp.com/attachments/1586843932816580699/1586848505610375311/image.png?ex=6b36bfd5&is=6b356e55&hm=528b08e7ff1a88f1482f60a47fa6337dd14890d7bbca83b0d002745cc5f7e109&",
 									"name": "image.png",
 									"content_type": "image/webp",
 									"width": 1612,
@@ -2589,7 +2647,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1586798599218663504/1586810191515615323/image.png?ex=6b35f367&is=6b34a1e7&hm=287a05499bc3de22da216e1cfe0a9914804b6365d8d8d7941a57016eb152ca9d&",
+									"url": "https://cdn.discordapp.com/attachments/1586798599218663504/1586810191515615323/image.png?ex=6b369c27&is=6b354aa7&hm=56999449f6d69dc56e81503471dcbb26580ff819ea12a7927c0fdde3721c08e1&",
 									"name": "image.png",
 									"content_type": "image/png",
 									"width": 1920,
@@ -2632,7 +2690,7 @@
 						"edited_timestamp": "2026-12-27T19:51:17.653000+00:00",
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1586510465595347015/1586510466098659591/image.png?ex=6b362dc3&is=6b34dc43&hm=39b541d6c36a833fc8527adb30ec6e2e68e60563eb7f917ffa2d25f468eba827&",
+								"url": "https://cdn.discordapp.com/attachments/1586510465595347015/1586510466098659591/image.png?ex=6b36d683&is=6b358503&hm=2d2523ceb35c92511966e1232f6d27f0a4b0f6faefa9dd507bf6d5502b51b6b7&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 818,
@@ -3165,8 +3223,8 @@
 						},
 						{
 							"id": "1586502613963374743",
-							"author": "belfegormel",
-							"author_color": "#ff8400",
+							"author": "raflesssia",
+							"author_color": null,
 							"avatar": "https://cdn.discordapp.com/avatars/483200783404367882/d5f920319097bc8a3920fcc4f2014ee3.png?size=64",
 							"content": "https://tenor.com/view/cat-wave-waving-sit-calico-gif-2550945032537629601",
 							"timestamp": "2026-12-26T21:54:58.962000+00:00",
@@ -3196,7 +3254,7 @@
 									"title": null,
 									"description": null,
 									"url": "https://cdn.discordapp.com/attachments/1052132997324865607/1275925695821910087/Telegram_cSPcnzqrrb.gif.gif",
-									"image": "https://cdn.discordapp.com/attachments/1052132997324865607/1275925695821910087/Telegram_cSPcnzqrrb.gif.gif?ex=6b361ca7&is=6b34cb27&hm=9e319abe18bfb28df04dfed5f96c56347ea49abc15db8408113349c51d8eea27&"
+									"image": "https://cdn.discordapp.com/attachments/1052132997324865607/1275925695821910087/Telegram_cSPcnzqrrb.gif.gif?ex=6b36c567&is=6b3573e7&hm=b700d8b5bab1f71aa808c44a2d84ec46959f84cec1c64b7ce3bfeeb545cf8525&"
 								}
 							],
 							"url": "https://discord.com/channels/1114276509146959982/1586485212395606026/1586503195851493511"
@@ -3211,7 +3269,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1586485212395606026/1586504373448745121/Iz_igry_-_Miragine_War_mp3.pm1.mp3?ex=6b362816&is=6b34d696&hm=d415412269cdc93b815af9d9070960af527e4e4cf29fe32c62c78d01bb4dd401&",
+									"url": "https://cdn.discordapp.com/attachments/1586485212395606026/1586504373448745121/Iz_igry_-_Miragine_War_mp3.pm1.mp3?ex=6b36d0d6&is=6b357f56&hm=d6d1cac4a5ab780cb76241b2512c21ff68c22ac759a1e54e587c862e99856312&",
 									"name": "Iz_igry_-_Miragine_War_mp3.pm1.mp3",
 									"content_type": "audio/mpeg3",
 									"width": null,
@@ -3436,7 +3494,7 @@
 									"title": null,
 									"description": null,
 									"url": "https://cdn.discordapp.com/attachments/1576405298808234146/1577038183991087124/Denchiku_kapustochka.gif",
-									"image": "https://cdn.discordapp.com/attachments/1576405298808234146/1577038183991087124/Denchiku_kapustochka.gif?ex=6b35ff03&is=6b34ad83&hm=c0f7ac12d2ec457e18e71e629564b745500538197d7f5c18edf28a977fad9e04&"
+									"image": "https://cdn.discordapp.com/attachments/1576405298808234146/1577038183991087124/Denchiku_kapustochka.gif?ex=6b36a7c3&is=6b355643&hm=75f7cf114f5c61f3d07cdcd05841581f7cf11bdb3880b67829e69b11dcbd234b&"
 								}
 							],
 							"url": "https://discord.com/channels/1114276509146959982/1585667613868949644/1585681475150286928"
@@ -3608,7 +3666,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1585364527644409876/1585364527862784123/2026-10-27_004822.png?ex=6b35f706&is=6b34a586&hm=0299e78570f40c947ee3661ca627b179ec16a59ce26ed4dfe066502688ba43aa&",
+								"url": "https://cdn.discordapp.com/attachments/1585364527644409876/1585364527862784123/2026-10-27_004822.png?ex=6b369fc6&is=6b354e46&hm=1d6ae3342810886e8d18a9229983eab64d1041d94550d1ed7eefc199295e3f5f&",
 								"name": "2026-10-27_004822.png",
 								"content_type": "image/png",
 								"width": 993,
@@ -4109,7 +4167,7 @@
 									"title": null,
 									"description": null,
 									"url": "https://cdn.discordapp.com/attachments/1040415733374533675/1304720094575984691/what.gif",
-									"image": "https://cdn.discordapp.com/attachments/1040415733374533675/1304720094575984691/what.gif?ex=6b360e47&is=6b34bcc7&hm=08d29c428e400c829ec672adfd5a01a271ae0822f6ae6c6c430f34ec18d6701c&"
+									"image": "https://cdn.discordapp.com/attachments/1040415733374533675/1304720094575984691/what.gif?ex=6b36b707&is=6b356587&hm=c812b05bc384764cc7c5fe4ed3f54eaa55d439d5ee94c5acf92ec2fe919306b6&"
 								}
 							],
 							"url": "https://discord.com/channels/1114276509146959982/1584924982566461602/1584930191048974336"
@@ -4169,7 +4227,7 @@
 									"title": null,
 									"description": null,
 									"url": "https://cdn.discordapp.com/attachments/809735854293385216/1443678597784273186/jew.gif",
-									"image": "https://cdn.discordapp.com/attachments/809735854293385216/1443678597784273186/jew.gif?ex=6b35fe37&is=6b34acb7&hm=b80c5280f023914127cb2c7ae965c05dea87c084d07f16db7ccb52ba3a852b3f&"
+									"image": "https://cdn.discordapp.com/attachments/809735854293385216/1443678597784273186/jew.gif?ex=6b36a6f7&is=6b355577&hm=d2fd97be72aea1bc02dbd1ff80fcde8fc547381dcaa743d0f1dc701c38d8c745&"
 								}
 							],
 							"url": "https://discord.com/channels/1114276509146959982/1584924982566461602/1584934400695476368"
@@ -4353,14 +4411,14 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1584854730205564980/1584854732449783850/2026-12-22_10.26.30_x-2560_z-2560.jpg?ex=6b36167d&is=6b34c4fd&hm=2d3db663b8e56432de842cbcedef9a8b7e0ef6e0d0463053d193f53440e5a9af&",
+								"url": "https://cdn.discordapp.com/attachments/1584854730205564980/1584854732449783850/2026-12-22_10.26.30_x-2560_z-2560.jpg?ex=6b36bf3d&is=6b356dbd&hm=40b36e003214529a0ad68a310f32799a2a3c962d88d91953cee2b04029ca28b9&",
 								"name": "2026-12-22_10.26.30_x-2560_z-2560.jpg",
 								"content_type": "image/jpeg",
 								"width": 5120,
 								"height": 5120
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1584854730205564980/1584854733502423050/image.png?ex=6b36167d&is=6b34c4fd&hm=3a23d80e147bba7a695ef43934112083a53b39a055f6ba0dd15426f5c23bb273&",
+								"url": "https://cdn.discordapp.com/attachments/1584854730205564980/1584854733502423050/image.png?ex=6b36bf3d&is=6b356dbd&hm=85ac5808d0b446fd2b97ea5ccb13476d28f24f3dcdfb3c7a894df8c61618e5e2&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1920,
@@ -4381,7 +4439,7 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1584854730205564980/1584857810943090780/image.png?ex=6b36195b&is=6b34c7db&hm=28e47a277fe4df27c597bf9e1aa4235e2da43b8e95f7089f4afd391926a4c866&",
+									"url": "https://cdn.discordapp.com/attachments/1584854730205564980/1584857810943090780/image.png?ex=6b36c21b&is=6b35709b&hm=27471a9993b3187f9a574dd7accdfad2863a59073948a59321ad2512b5a1ed93&",
 									"name": "image.png",
 									"content_type": "image/webp",
 									"width": 713,
@@ -4439,21 +4497,21 @@
 						"edited_timestamp": "2026-12-21T21:23:30.173000+00:00",
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1584682461991014611/1584682462389211331/image.png?ex=6b361ecd&is=6b34cd4d&hm=90dabc596aed1715fe379eca2cb279281d3fb940e13a4a619db820d2c84984b4&",
+								"url": "https://cdn.discordapp.com/attachments/1584682461991014611/1584682462389211331/image.png?ex=6b36c78d&is=6b35760d&hm=260ca7b76f3e8d0af8bc7620ecf2061f36061331e6958d08f9a265bf51403409&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1717,
 								"height": 925
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1584682461991014611/1584682462863163513/image.png?ex=6b361ecd&is=6b34cd4d&hm=513b3d754b56313b2262e60e6b404c44cff0302f8a4d35d1c794f8c140251548&",
+								"url": "https://cdn.discordapp.com/attachments/1584682461991014611/1584682462863163513/image.png?ex=6b36c78d&is=6b35760d&hm=e3c3f8c7cd3578d5a7d7c91c02e6c419d4a67dff2e129fcbf5cd9eabd5213d79&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1649,
 								"height": 882
 							},
 							{
-								"url": "https://cdn.discordapp.com/attachments/1584682461991014611/1584682463333060739/image.png?ex=6b361ecd&is=6b34cd4d&hm=3a77420de5d5f592cdd04d56d714322c4573117b1e48b0743417cbed18441ead&",
+								"url": "https://cdn.discordapp.com/attachments/1584682461991014611/1584682463333060739/image.png?ex=6b36c78d&is=6b35760d&hm=041e370ef17ded399d3811e0bbd4360403da46aa9551c68c17e8dceed1e9d4ba&",
 								"name": "image.png",
 								"content_type": "image/png",
 								"width": 1409,
@@ -4626,7 +4684,7 @@
 						"edited_timestamp": null,
 						"attachments": [
 							{
-								"url": "https://cdn.discordapp.com/attachments/1584644249239035904/1584644249494753400/2026-12-21_204825.png?ex=6b35fb36&is=6b34a9b6&hm=e734cb5e1c10145924ac6125d912a8b61768f126008effb1965c35d7aeed8f53&",
+								"url": "https://cdn.discordapp.com/attachments/1584644249239035904/1584644249494753400/2026-12-21_204825.png?ex=6b36a3f6&is=6b355276&hm=6012404bf481b9923f546e4b8c500fbed37f206149ed01fd71c8133cc251bc9e&",
 								"name": "2026-12-21_204825.png",
 								"content_type": "image/png",
 								"width": 901,
@@ -4688,14 +4746,14 @@
 							"edited_timestamp": null,
 							"attachments": [
 								{
-									"url": "https://cdn.discordapp.com/attachments/1584644249239035904/1584685954852192377/image.png?ex=6b36220d&is=6b34d08d&hm=9b2421014b5334c73296b40d113eb76e7b53e9711715ab3d8e450b87a8aaa59e&",
+									"url": "https://cdn.discordapp.com/attachments/1584644249239035904/1584685954852192377/image.png?ex=6b36cacd&is=6b35794d&hm=2723b7e0f4e9cd474a0b72b1b05826f242cf3b7304df5fa611a651db3a33f131&",
 									"name": "image.png",
 									"content_type": "image/webp",
 									"width": 848,
 									"height": 599
 								},
 								{
-									"url": "https://cdn.discordapp.com/attachments/1584644249239035904/1584685955292602448/image.png?ex=6b36220d&is=6b34d08d&hm=d4bcfe59a7dae0148e1154e7386fe4e4d6a7b3afd97e7a4d9bcf859451defa5b&",
+									"url": "https://cdn.discordapp.com/attachments/1584644249239035904/1584685955292602448/image.png?ex=6b36cacd&is=6b35794d&hm=3f5b55dd7f2fd096d39eddbdc0c36087a75bc8517596d09c36db6d93f5096da2&",
 									"name": "image.png",
 									"content_type": "image/webp",
 									"width": 682,
